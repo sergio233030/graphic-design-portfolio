@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SERGIO FEBLES — Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="hdr">
+    <div class="hdr-inner">
+      <a class="mark" href="index.html">SERGIO FEBLES</a>
+      <button class="nav-btn" type="button" aria-expanded="false" aria-label="Toggle navigation">MENU</button>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="work.html">Work</a>
+        <a class="active" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="page-head">
+      <p class="eyebrow">04 / CONTACT</p>
+      <h1>Start a Design Inquiry</h1>
+      <p class="sub">Reach out for poster commissions, cover art, editorial layouts, or 3D visual assets.</p>
+    </section>
+
+    <section class="split">
+      <div class="box">
+        <h2>Studio Details</h2>
+        <p>Available for freelance graphic design, print layouts, album/book cover art, and 3D modeling collaborations.</p>
+        <ul class="rows">
+          <li><span>Location</span><strong>Port St. Lucie, FL</strong></li>
+          <li><span>Status</span><strong>Open for Projects</strong></li>
+        </ul>
+      </div>
+
+      <form id="inquiry-form" class="box" novalidate>
+        <div class="field">
+          <label for="full-name">Name</label>
+          <input id="full-name" name="full-name" type="text" placeholder="Your name" required>
+        </div>
+
+        <div class="field">
+          <label for="email-addr">Email</label>
+          <input id="email-addr" name="email-addr" type="email" placeholder="you@example.com" required>
+        </div>
+
+        <div class="field">
+          <label for="service-type">Project Type</label>
+          <select id="service-type" name="service-type">
+            <option value="Poster Design">Poster Design</option>
+            <option value="Editorial / Book Cover">Editorial / Book Cover</option>
+            <option value="3D Modeling">3D Modeling</option>
+            <option value="Brand / Visual Identity">Brand / Visual Identity</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="message-box">Project Brief</label>
+          <textarea id="message-box" name="message-box" rows="4" placeholder="Describe deliverables, dimensions, or timeline..." required></textarea>
+        </div>
+
+        <button class="btn-solid full" type="submit">Send Inquiry</button>
+        <p id="form-note" class="form-note" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="ftr">
+    <span>SERGIO FEBLES</span>
+    <span>2026</span>
+  </footer>
+</body>
+</html>
