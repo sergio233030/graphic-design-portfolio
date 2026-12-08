@@ -3,54 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SERGIO FEBLES — About</title>
+  <title>About — Sergio Febles</title>
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
 </head>
 <body>
-  <header class="hdr">
-    <div class="hdr-inner">
-      <a class="mark" href="index.html">SERGIO FEBLES</a>
-      <button class="nav-btn" type="button" aria-expanded="false" aria-label="Toggle navigation">MENU</button>
-      <nav class="nav" aria-label="Primary">
-        <a href="index.html">Home</a>
-        <a class="active" href="about.html">About</a>
-		 <a href="services.html">Services</a> 
-        <a href="work.html">Work</a>
-		  <a href="case-study-posters.html">Case Study 01</a>
-  <a href="case-study-3d-editorial.html">Case Study 02</a>
+  <header class="site-header">
+    <a class="brand" href="index.html">Sergio Febles</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a href="services.html">Services</a>
+      <a href="work.html">Work</a>
+      <a href="typography.html">Case Study 01</a>
+  <a href="3d.html">Case Study 02</a>
   <a href="blog.html">Blog</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </div>
+      <a href="contact.html">Contact</a>
+    </nav>
   </header>
 
-  <main class="main">
-    <section class="page-head">
-      <p class="eyebrow">02 / ABOUT</p>
-      <h1>Hands-on visual craft from concept to final print.</h1>
-      <p class="sub">Digital designer specializing in typography, posters, editorial layouts, and 3D assets.</p>
+  <main class="container">
+    <section class="hero">
+      <span class="eyebrow">02 / Background &amp; Practice</span>
+      <h1>About</h1>
+      <p class="lead">Graphic and digital designer focused on Swiss grid systems, typography, editorial layouts, and 3D visual studies.</p>
     </section>
 
-    <section class="split">
-      <div class="box">
+    <section class="split-grid">
+      <article class="panel">
+        <span class="index">01</span>
         <h2>Design Approach</h2>
-        <p>Every project starts with clear grid structure and fast visual blocking before dialing in typography spacing, texture, and color grading.</p>
-      </div>
-      <div class="box">
-        <h2>Software &amp; Workflow</h2>
-        <ul class="rows">
-          <li><span>Vector &amp; Layout</span><strong>Adobe Illustrator</strong></li>
-          <li><span>Compositing &amp; Color</span><strong>Photoshop</strong></li>
-          <li><span>3D &amp; Visual Effects</span><strong>Maya &amp; Nuke</strong></li>
-        </ul>
-      </div>
+        <p>Structured grids, sharp edges, high-contrast hierarchy, and disciplined spacing across print, web, and 3D work.</p>
+        <a class="text-link" href="services.html">Explore Services</a>
+      </article>
+
+      <article class="panel">
+        <span class="index">02</span>
+        <h2>Tools &amp; Workflow</h2>
+        <p>Working across Photoshop, Illustrator, InDesign, Dreamweaver, Maya, and Nuke to move concepts from sketch to final build.</p>
+        <a class="text-link" href="work.html">See Selected Work</a>
+      </article>
     </section>
   </main>
 
-  <footer class="ftr">
-    <span>SERGIO FEBLES</span>
-    <span>2026</span>
+  <footer class="site-footer">
+    <span>Sergio Febles 2026</span>
+    <a href="contact.html">Get in Touch</a>
   </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const siteNav = document.querySelector('.site-nav');
+    if (menuToggle && siteNav) {
+      menuToggle.addEventListener('click', () => {
+        const isOpen = siteNav.classList.toggle('is-open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+  </script>
 </body>
 </html>
