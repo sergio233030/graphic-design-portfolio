@@ -3,15 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SERGIO FEBLES — Process Notes</title>
+  <title>Blog — Sergio Febles</title>
   <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="index.html">SERGIO FEBLES</a>
-    <button class="menu-toggle" type="button" aria-expanded="false">MENU</button>
-    <nav class="site-nav">
+    <a class="brand" href="index.html">Sergio Febles</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
       <a href="services.html">Services</a>
@@ -25,28 +24,54 @@
 
   <main class="container">
     <section class="hero">
-      <p class="eyebrow">04 / PROCESS LOGS &amp; NOTES</p>
-      <h1>Studio Notes</h1>
-      <p class="lead">Short entries on layout structure, file organization, and publishing static builds on GitHub Pages.</p>
+      <span class="eyebrow">07 / Process &amp; Studio Notes</span>
+      <h1>Design Journal</h1>
+      <p class="lead">Breakdown notes on the data privacy poster, The Last Hour skyline layout, and the 3D house render.</p>
     </section>
 
     <section class="stack">
       <article class="panel">
-        <span class="meta">NOTE 01</span>
-        <h2>Case-Sensitive Paths on Static Hosts</h2>
-        <p>Keep folder and file names lowercase (`css/`, `js/`, `images/`) so live URLs match HTML links without 404s.</p>
+        <img class="card-thumb" src="images/Typography 11.jpg" alt="Dark portrait campaign poster with red NOT FOR SALE bar and #RECLAIMYOURDATA label">
+        <span class="meta">01 / Data Privacy Campaign Poster</span>
+        <h2>High-Contrast Red Against Deep Shadows</h2>
+        <p>Pairing a low-key monochrome portrait with sharp red blocks for "NOT FOR SALE" and "#RECLAIMYOURDATA / EFF.ORG" creates immediate focal tension without extra clutter.</p>
+        <a class="text-link" href="typography.html">Read Poster Case Study</a>
       </article>
-      <article class="panel">
-        <span class="meta">NOTE 02</span>
-        <h2>Swiss Grid Restraint</h2>
-        <p>Use sharp 1px/2px borders, strong alignment, and a single cobalt accent to keep multi-page sites cohesive.</p>
-      </article>
+
+      <div class="split-grid">
+        <article class="card">
+          <img class="card-thumb" src="images/febles_netflix.jpg" alt="The Last Hour editorial spread over a dark illuminated city skyline">
+          <span class="meta">02 / The Last Hour Editorial</span>
+          <h2>Framing Type Over a Night Skyline</h2>
+          <p>Positioning tall condensed display lettering against dark sky and illuminated high-rise windows balances legibility with late-night atmosphere.</p>
+          <a class="text-link" href="3d.html">View Editorial Study</a>
+        </article>
+
+        <article class="card">
+          <img class="card-thumb" src="images/sergio_houseimageangle1.jpg" alt="3D stylized cottage on a rocky island surrounded by autumn trees and water reflections">
+          <span class="meta">03 / Stylized 3D Island House</span>
+          <h2>Warm Light, Foliage, and Water Reflections</h2>
+          <p>Combining a glowing cottage window, autumn trees, stone shoreline edges, and calm water reflections anchors the stylized 3D environment.</p>
+          <a class="text-link" href="work.html">See All Work</a>
+        </article>
+      </div>
     </section>
   </main>
 
   <footer class="site-footer">
-    <span>SERGIO FEBLES 2026</span>
-    <a href="index.html">Back to Home</a>
+    <span>Sergio Febles 2026</span>
+    <a href="contact.html">Get in Touch</a>
   </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const siteNav = document.querySelector('.site-nav');
+    if (menuToggle && siteNav) {
+      menuToggle.addEventListener('click', () => {
+        const isOpen = siteNav.classList.toggle('is-open');
+        menuToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+    }
+  </script>
 </body>
 </html>
